@@ -65,11 +65,11 @@ O único requisito para executar este projeto é ter o **Python 3** instalado.
 1.  Clone o repositório para a sua máquina local (ou baixe os arquivos).
 
     ```sh
-    git clone https://github.com/viniciuswt/
+    git clone https://github.com/viniciuswt/Seminario-II---PAA
     ```
 2.  Navegue até a pasta do projeto.
     ```sh
-    cd Seminario-
+    cd Seminario-II---PAA
     ```
 
 ---
