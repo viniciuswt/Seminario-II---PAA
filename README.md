@@ -144,7 +144,7 @@ A estratégia utilizada baseia-se na construção de uma tabela para evitar rec�
 
 A apresentação completa do projeto, explicando a teoria da NP-Completude aplicada à Mochila e demonstrando a execução do código, está disponível em nosso canal no YouTube.
 
-[![Assista a Apresentação no YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/G3DA4ZuuXe0)
+[![Assista a Apresentação no YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=xbDcQ-tJtjo)
 
 ---
 

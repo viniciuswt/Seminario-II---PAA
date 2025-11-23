@@ -16,8 +16,8 @@ def mochila_01_pd(W, pesos, valores, n):
     dp = [[0 for x in range(W + 1)] for y in range(n + 1)]
 
     # Preenche a tabela DP iterativamente (bottom-up)
-    for i in range(1, n + 1):  # Itera sobre os itens (de 1 a n)
-        for j in range(1, W + 1):  # Itera sobre as capacidades (de 1 a W)
+    for i in range(1, n + 1):  # interação sobre os itens (de 1 a n)
+        for j in range(1, W + 1):  # interação sobre as capacidades (de 1 a W)
             
             # Índices dos arrays (base 0)
             peso_item_atual = pesos[i-1]
